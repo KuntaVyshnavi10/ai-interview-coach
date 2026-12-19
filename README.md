@@ -10,7 +10,7 @@ AI Interview Coach is an open-source platform that helps students and job seeker
 * Suggestions for improving ATS compatibility
 * Identification of missing skills and keywords
 
-### Mock Interviews
+### Mock Interviews 
 
 * Technical interview simulations
 * Behavioral interview practice
